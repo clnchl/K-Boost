@@ -5,6 +5,7 @@ class Word {
   final String romanisation;
   final String translation;
   final String categoryId;
+  final String grammaticalType;
 
   const Word({
     required this.id,
@@ -12,5 +13,6 @@ class Word {
     required this.romanisation,
     required this.translation,
     required this.categoryId,
+    required this.grammaticalType,
   });
 }

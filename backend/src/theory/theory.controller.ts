@@ -1,6 +1,7 @@
 import { Controller, Get, Param } from '@nestjs/common';
-import { Category, Word, WordDetail } from '@prisma/client';
+import { Category, Word } from '@prisma/client';
 import { IdParamDto } from '../common/dto/id-param.dto';
+import { WordDetailResponseDto } from './dto/word-detail.response';
 import { TheoryService } from './theory.service';
 
 // Ce controller expose les routes HTTP pour accéder aux données de théorie
@@ -23,7 +24,7 @@ export class TheoryController {
 
   // Récupère le détail complet d'un mot spécifique 
   @Get('words/:id')
-  async getWordDetail(@Param() params: IdParamDto): Promise<WordDetail> {
+  async getWordDetail(@Param() params: IdParamDto): Promise<WordDetailResponseDto> {
     return this.theoryService.getWordDetail(params.id);
   }
 }

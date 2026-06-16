@@ -7,6 +7,7 @@ class WordModel extends Word {
     required super.romanisation,
     required super.translation,
     required super.categoryId,
+    required super.grammaticalType,
   });
 
   // Convertit JSON du backend → WordModel
@@ -17,6 +18,7 @@ class WordModel extends Word {
       romanisation: json['romanisation'] as String,
       translation: json['translation'] as String,
       categoryId: json['categoryId'] as String,
+      grammaticalType: json['grammaticalType'] as String,
     );
   }
 
@@ -28,6 +30,7 @@ class WordModel extends Word {
       'romanisation': romanisation,
       'translation': translation,
       'categoryId': categoryId,
+      'grammaticalType': grammaticalType,
     };
   }
 }

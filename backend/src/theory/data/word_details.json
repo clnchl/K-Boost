@@ -4,7 +4,6 @@
     "korean": "나",
     "romanisation": "na",
     "translation": "Je/Moi",
-    "grammaticalType": "Pronom",
     "exampleSentence": "나는 학생입니다 (na-neun haksaeng-imnida) - Je suis étudiant"
   },
   {
@@ -12,7 +11,6 @@
     "korean": "너",
     "romanisation": "neo",
     "translation": "Tu/Toi",
-    "grammaticalType": "Pronom",
     "exampleSentence": "너는 누구니? (neo-neun nuguni?) - Qui es-tu ?"
   },
   {
@@ -20,7 +18,6 @@
     "korean": "먹다",
     "romanisation": "meokda",
     "translation": "Manger",
-    "grammaticalType": "Verbe",
     "exampleSentence": "나는 밥을 먹습니다 (na-neun bap-eul meokseumnida) - Je mange du riz"
   },
   {
@@ -28,7 +25,6 @@
     "korean": "가다",
     "romanisation": "gada",
     "translation": "Aller",
-    "grammaticalType": "Verbe",
     "exampleSentence": "학교에 가요 (hakgyo-e gayo) - Je vais à l'école"
   },
   {
@@ -36,7 +32,6 @@
     "korean": "크다",
     "romanisation": "keuda",
     "translation": "Grand",
-    "grammaticalType": "Adjectif descriptif",
     "exampleSentence": "이 집은 커요 (i jib-eun keoyo) - Cette maison est grande"
   },
   {
@@ -44,7 +39,6 @@
     "korean": "작다",
     "romanisation": "jakda",
     "translation": "Petit",
-    "grammaticalType": "Adjectif descriptif",
     "exampleSentence": "그 고양이는 작아요 (geu goyangi-neun jagayo) - Ce chat est petit"
   },
   {
@@ -52,7 +46,6 @@
     "korean": "은/는",
     "romanisation": "eun/neun",
     "translation": "Particule de thème",
-    "grammaticalType": "Particule",
     "exampleSentence": "나는 학생입니다 (na-neun haksaeng-imnida) - Quant à moi, je suis étudiant"
   },
   {
@@ -60,7 +53,6 @@
     "korean": "을/를",
     "romanisation": "eul/reul",
     "translation": "Particule d'objet",
-    "grammaticalType": "Particule",
     "exampleSentence": "밥을 먹습니다 (bap-eul meokseumnida) - Je mange du riz"
   },
   {
@@ -68,7 +60,6 @@
     "korean": "이/가",
     "romanisation": "i/ga",
     "translation": "Particule de sujet",
-    "grammaticalType": "Particule",
     "exampleSentence": "고양이가 귀여워요 (goyangi-ga gwiyeowoyo) - Le chat est mignon"
   },
   {
@@ -76,7 +67,6 @@
     "korean": "하나",
     "romanisation": "hana",
     "translation": "Un",
-    "grammaticalType": "Nombre",
     "exampleSentence": "하나, 둘, 셋 (hana, dul, set) - Un, deux, trois"
   },
   {
@@ -84,7 +74,6 @@
     "korean": "둘",
     "romanisation": "dul",
     "translation": "Deux",
-    "grammaticalType": "Nombre",
     "exampleSentence": "사과가 둘 있어요 (sagwa-ga dul isseoyo) - Il y a deux pommes"
   },
   {
@@ -92,7 +81,6 @@
     "korean": "아버지",
     "romanisation": "abeoji",
     "translation": "Père",
-    "grammaticalType": "Nom",
     "exampleSentence": "내 아버지는 의사입니다 (nae abeoji-neun uisa-imnida) - Mon père est médecin"
   },
   {
@@ -100,7 +88,6 @@
     "korean": "어머니",
     "romanisation": "eomeoni",
     "translation": "Mère",
-    "grammaticalType": "Nom",
     "exampleSentence": "어머니는 선생님입니다 (eomeoni-neun seonsaengnim-imnida) - Ma mère est professeure"
   },
   {
@@ -108,7 +95,6 @@
     "korean": "안녕하세요",
     "romanisation": "annyeonghaseyo",
     "translation": "Bonjour",
-    "grammaticalType": "Salutation",
     "exampleSentence": "안녕하세요! (annyeonghaseyo!) - Bonjour !"
   },
   {
@@ -116,7 +102,6 @@
     "korean": "감사합니다",
     "romanisation": "gamsahamnida",
     "translation": "Merci",
-    "grammaticalType": "Salutation",
     "exampleSentence": "감사합니다 (gamsahamnida) - Merci"
   },
   {
@@ -124,7 +109,6 @@
     "korean": "죄송합니다",
     "romanisation": "joesonghamnida",
     "translation": "Désolé / Pardon",
-    "grammaticalType": "Salutation",
     "exampleSentence": "죄송합니다 (joesonghamnida) - Je suis désolé"
   },
   {
@@ -132,7 +116,6 @@
     "korean": "안녕히 가세요",
     "romanisation": "annyeonghi gaseyo",
     "translation": "Au revoir",
-    "grammaticalType": "Salutation",
     "exampleSentence": "안녕히 가세요! (annyeonghi gaseyo!) - Au revoir !"
   },
   {
@@ -140,7 +123,6 @@
     "korean": "사람",
     "romanisation": "saram",
     "translation": "Personne",
-    "grammaticalType": "Nom",
     "exampleSentence": "좋은 사람입니다 (joeun saram-imnida) - C'est une bonne personne"
   },
   {
@@ -148,7 +130,6 @@
     "korean": "학생",
     "romanisation": "haksaeng",
     "translation": "Étudiant",
-    "grammaticalType": "Nom",
     "exampleSentence": "저는 학생입니다 (jeoneun haksaeng-imnida) - Je suis étudiant"
   },
   {
@@ -156,7 +137,6 @@
     "korean": "학교",
     "romanisation": "hakgyo",
     "translation": "École",
-    "grammaticalType": "Nom",
     "exampleSentence": "학교에 갑니다 (hakgyo-e gamnida) - Je vais à l'école"
   },
   {
@@ -164,7 +144,6 @@
     "korean": "집",
     "romanisation": "jip",
     "translation": "Maison",
-    "grammaticalType": "Nom",
     "exampleSentence": "집에 있어요 (jib-e isseoyo) - Je suis à la maison"
   },
   {
@@ -172,7 +151,6 @@
     "korean": "물",
     "romanisation": "mul",
     "translation": "Eau",
-    "grammaticalType": "Nom",
     "exampleSentence": "물을 마셔요 (mul-eul masyeoyo) - Je bois de l'eau"
   },
   {
@@ -180,7 +158,6 @@
     "korean": "밥",
     "romanisation": "bap",
     "translation": "Riz / Repas",
-    "grammaticalType": "Nom",
     "exampleSentence": "밥을 먹어요 (bap-eul meogeoyo) - Je mange un repas"
   },
   {
@@ -188,7 +165,6 @@
     "korean": "책",
     "romanisation": "chaek",
     "translation": "Livre",
-    "grammaticalType": "Nom",
     "exampleSentence": "책을 읽어요 (chaek-eul ilgeoyo) - Je lis un livre"
   },
   {
@@ -196,7 +172,6 @@
     "korean": "친구",
     "romanisation": "chingu",
     "translation": "Ami",
-    "grammaticalType": "Nom",
     "exampleSentence": "친구를 만나요 (chingu-reul mannayo) - Je rencontre un ami"
   },
   {
@@ -204,7 +179,6 @@
     "korean": "누구",
     "romanisation": "nugu",
     "translation": "Qui",
-    "grammaticalType": "Mot interrogatif",
     "exampleSentence": "저 사람은 누구예요? (jeo saram-eun nugu-yeyo?) - Qui est cette personne ?"
   },
   {
@@ -212,7 +186,6 @@
     "korean": "무엇",
     "romanisation": "mueot",
     "translation": "Quoi",
-    "grammaticalType": "Mot interrogatif",
     "exampleSentence": "무엇을 먹어요? (mueos-eul meogeoyo?) - Que manges-tu ?"
   },
   {
@@ -220,7 +193,6 @@
     "korean": "어디",
     "romanisation": "eodi",
     "translation": "Où",
-    "grammaticalType": "Mot interrogatif",
     "exampleSentence": "학교는 어디에 있어요? (hakgyo-neun eodie isseoyo?) - Où est l'école ?"
   },
   {
@@ -228,7 +200,6 @@
     "korean": "언제",
     "romanisation": "eonje",
     "translation": "Quand",
-    "grammaticalType": "Mot interrogatif",
     "exampleSentence": "언제 가요? (eonje gayo?) - Quand pars-tu ?"
   },
   {
@@ -236,7 +207,6 @@
     "korean": "왜",
     "romanisation": "wae",
     "translation": "Pourquoi",
-    "grammaticalType": "Mot interrogatif",
     "exampleSentence": "왜 웃어요? (wae useoyo?) - Pourquoi ris-tu ?"
   },
   {
@@ -244,7 +214,6 @@
     "korean": "어떻게",
     "romanisation": "eotteoke",
     "translation": "Comment",
-    "grammaticalType": "Mot interrogatif",
     "exampleSentence": "어떻게 가요? (eotteoke gayo?) - Comment y aller ?"
   },
   {
@@ -252,7 +221,6 @@
     "korean": "보다",
     "romanisation": "boda",
     "translation": "Voir",
-    "grammaticalType": "Verbe",
     "exampleSentence": "영화를 봐요 (yeonghwa-reul bwayo) - Je regarde un film"
   },
   {
@@ -260,7 +228,6 @@
     "korean": "하다",
     "romanisation": "hada",
     "translation": "Faire",
-    "grammaticalType": "Verbe",
     "exampleSentence": "숙제를 해요 (sukje-reul haeyo) - Je fais mes devoirs"
   },
   {
@@ -268,7 +235,6 @@
     "korean": "오다",
     "romanisation": "oda",
     "translation": "Venir",
-    "grammaticalType": "Verbe",
     "exampleSentence": "친구가 와요 (chingu-ga wayo) - Mon ami vient"
   },
   {
@@ -276,7 +242,6 @@
     "korean": "마시다",
     "romanisation": "masida",
     "translation": "Boire",
-    "grammaticalType": "Verbe",
     "exampleSentence": "물을 마셔요 (mul-eul masyeoyo) - Je bois de l'eau"
   },
   {
@@ -284,7 +249,6 @@
     "korean": "공부하다",
     "romanisation": "gongbuhada",
     "translation": "Étudier",
-    "grammaticalType": "Verbe",
     "exampleSentence": "한국어를 공부해요 (hangugeo-reul gongbuhaeyo) - J'étudie le coréen"
   },
   {
@@ -292,7 +256,6 @@
     "korean": "좋다",
     "romanisation": "jota",
     "translation": "Bon",
-    "grammaticalType": "Adjectif descriptif",
     "exampleSentence": "날씨가 좋아요 (nalssi-ga joayo) - Il fait beau"
   },
   {
@@ -300,7 +263,6 @@
     "korean": "나쁘다",
     "romanisation": "nappeuda",
     "translation": "Mauvais",
-    "grammaticalType": "Adjectif descriptif",
     "exampleSentence": "기분이 나빠요 (gibun-i nappayo) - Je me sens mal"
   },
   {
@@ -308,7 +270,6 @@
     "korean": "빠르다",
     "romanisation": "ppareuda",
     "translation": "Rapide",
-    "grammaticalType": "Adjectif descriptif",
     "exampleSentence": "기차가 빨라요 (gicha-ga ppallayo) - Le train est rapide"
   },
   {
@@ -316,7 +277,6 @@
     "korean": "느리다",
     "romanisation": "neurida",
     "translation": "Lent",
-    "grammaticalType": "Adjectif descriptif",
     "exampleSentence": "인터넷이 느려요 (inteonet-i neuryeoyo) - Internet est lent"
   },
   {
@@ -324,7 +284,6 @@
     "korean": "셋",
     "romanisation": "set",
     "translation": "Trois",
-    "grammaticalType": "Nombre",
     "exampleSentence": "고양이가 셋 있어요 (goyangi-ga set isseoyo) - Il y a trois chats"
   },
   {
@@ -332,7 +291,6 @@
     "korean": "넷",
     "romanisation": "net",
     "translation": "Quatre",
-    "grammaticalType": "Nombre",
     "exampleSentence": "사과가 넷 있어요 (sagwa-ga net isseoyo) - Il y a quatre pommes"
   },
   {
@@ -340,7 +298,6 @@
     "korean": "다섯",
     "romanisation": "daseot",
     "translation": "Cinq",
-    "grammaticalType": "Nombre",
     "exampleSentence": "학생이 다섯 명 있어요 (haksaeng-i daseot myeong isseoyo) - Il y a cinq étudiants"
   },
   {
@@ -348,7 +305,6 @@
     "korean": "형",
     "romanisation": "hyeong",
     "translation": "Grand frère (pour un garçon)",
-    "grammaticalType": "Nom",
     "exampleSentence": "형이 집에 있어요 (hyeong-i jib-e isseoyo) - Mon grand frère est à la maison"
   },
   {
@@ -356,7 +312,6 @@
     "korean": "누나",
     "romanisation": "nuna",
     "translation": "Grande sœur (pour un garçon)",
-    "grammaticalType": "Nom",
     "exampleSentence": "누나가 친절해요 (nuna-ga chinjeolhaeyo) - Ma grande sœur est gentille"
   },
   {
@@ -364,7 +319,6 @@
     "korean": "오늘",
     "romanisation": "oneul",
     "translation": "Aujourd'hui",
-    "grammaticalType": "Nom temporel",
     "exampleSentence": "오늘 날씨가 좋아요 (oneul nalssi-ga joayo) - Il fait beau aujourd'hui"
   },
   {
@@ -372,7 +326,6 @@
     "korean": "내일",
     "romanisation": "naeil",
     "translation": "Demain",
-    "grammaticalType": "Nom temporel",
     "exampleSentence": "내일 학교에 가요 (naeil hakgyo-e gayo) - Je vais à l'école demain"
   },
   {
@@ -380,7 +333,174 @@
     "korean": "어제",
     "romanisation": "eoje",
     "translation": "Hier",
-    "grammaticalType": "Nom temporel",
     "exampleSentence": "어제 친구를 만났어요 (eoje chingu-reul mannasseoyo) - J'ai rencontré un ami hier"
+  },
+  {
+    "id": "60",
+    "korean": "의",
+    "romanisation": "ui",
+    "translation": "Particule possessive",
+    "exampleSentence": "학교의 학생 (hakgyo-ui haksaeng) - L'étudiant de l'école"
+  },
+  {
+    "id": "61",
+    "korean": "에",
+    "romanisation": "e",
+    "translation": "Particule de lieu",
+    "exampleSentence": "학교에 갑니다 (hakgyo-e gamnida) - Je vais à l'école"
+  },
+  {
+    "id": "62",
+    "korean": "에서",
+    "romanisation": "eseo",
+    "translation": "Particule de lieu (action) / de (provenance d'un lieu)",
+    "exampleSentence": "도서관에서 공부해요 (doseogwan-eseo gongbuhaeyo) — J'étudie à la bibliothèque. / 서울에서 왔어요 (Seoul-eseo wasseoyo) — Je viens de Séoul."
+  },
+  {
+    "id": "63",
+    "korean": "으로/로",
+    "romanisation": "euro/ro",
+    "translation": "Particule de direction / moyen",
+    "exampleSentence": "버스로 가요 (beoseu-ro gayo) — J'y vais en bus. / 오른쪽으로 가세요 (oreunjjok-euro gaseyo) — Allez à droite."
+  },
+  {
+    "id": "64",
+    "korean": "에게/한테",
+    "romanisation": "ege/hante",
+    "translation": "Particule de destination (personne)",
+    "exampleSentence": "친구에게 줬어요 (chingu-ege jwosseoyo) — Je l'ai donné à mon ami."
+  },
+  {
+    "id": "65",
+    "korean": "에게서/한테서",
+    "romanisation": "egeseo/hanteseo",
+    "translation": "Particule de provenance (personne)",
+    "exampleSentence": "친구에게서 편지를 받았어요 (chingu-egeseo pyeonji-reul badasseoyo) — J'ai reçu une lettre de mon ami."
+  },
+  {
+    "id": "66",
+    "korean": "와/과",
+    "romanisation": "wa/gwa",
+    "translation": "Particule « et / avec » (formel)",
+    "exampleSentence": "사과와 바나나를 먹었어요 (sagwa-wa banana-reul meogeosseoyo) — J'ai mangé une pomme et une banane."
+  },
+  {
+    "id": "67",
+    "korean": "이랑/랑",
+    "romanisation": "irang/rang",
+    "translation": "Particule « et / avec » (informel)",
+    "exampleSentence": "친구랑 영화를 봤어요 (chingu-rang yeonghwa-reul bwasseoyo) — J'ai regardé un film avec mon ami."
+  },
+  {
+    "id": "68",
+    "korean": "도",
+    "romanisation": "do",
+    "translation": "Particule « aussi / également »",
+    "exampleSentence": "저도 학생이에요 (jeo-do haksaeng-ieyo) — Moi aussi, je suis étudiant."
+  },
+  {
+    "id": "69",
+    "korean": "만",
+    "romanisation": "man",
+    "translation": "Particule « seulement »",
+    "exampleSentence": "물만 마셔요 (mul-man mashyeoyo) — Je bois seulement de l'eau."
+  },
+  {
+    "id": "70",
+    "korean": "부터",
+    "romanisation": "buteo",
+    "translation": "Particule « depuis / à partir de »",
+    "exampleSentence": "아침부터 저녁까지 일해요 (achim-buteo jeonyeok-kkaji ilhaeyo) — Je travaille du matin jusqu'au soir."
+  },
+  {
+    "id": "71",
+    "korean": "까지",
+    "romanisation": "kkaji",
+    "translation": "Particule « jusqu'à »",
+    "exampleSentence": "서울까지 두 시간 걸려요 (Seoul-kkaji du sigan geollyeoyo) — Il faut deux heures pour aller jusqu'à Séoul."
+  },
+  {
+    "id": "72",
+    "korean": "보다",
+    "romanisation": "boda",
+    "translation": "Particule de comparaison « plus que »",
+    "exampleSentence": "저보다 키가 커요 (jeo-boda ki-ga keoyo) — Il est plus grand que moi."
+  },
+  {
+    "id": "73",
+    "korean": "처럼",
+    "romanisation": "cheoreom",
+    "translation": "Particule « comme / tel que »",
+    "exampleSentence": "새처럼 날고 싶어요 (sae-cheoreom nalgo sipeoyo) — Je veux voler comme un oiseau."
+  },
+  {
+    "id": "74",
+    "korean": "마다",
+    "romanisation": "mada",
+    "translation": "Particule « chaque / tous les »",
+    "exampleSentence": "날마다 운동해요 (nal-mada undonghaeyo) — Je fais du sport tous les jours."
+  },
+  {
+    "id": "75",
+    "korean": "밖에",
+    "romanisation": "bakke",
+    "translation": "Particule restrictive « que » (avec négation)",
+    "exampleSentence": "천 원밖에 없어요 (cheon won-bakke eopseoyo) — Je n'ai que mille wons."
+  },
+  {
+    "id": "76",
+    "korean": "께",
+    "romanisation": "kke",
+    "translation": "Particule de destination (honorifique)",
+    "exampleSentence": "선생님께 드렸어요 (seonsaengnim-kke deuryeosseoyo) — Je l'ai offert au professeur."
+  },
+  {
+    "id": "77",
+    "korean": "께서",
+    "romanisation": "kkeseo",
+    "translation": "Particule de sujet (honorifique)",
+    "exampleSentence": "선생님께서 오셨어요 (seonsaengnim-kkeseo osyeosseoyo) — Le professeur est arrivé."
+  },
+  {
+    "id": "78",
+    "korean": "이나/나",
+    "romanisation": "ina/na",
+    "translation": "Particule « ou »",
+    "exampleSentence": "커피나 차를 드릴까요? (keopi-na cha-reul deurilkkayo?) — Je vous sers du café ou du thé ?"
+  },
+  {
+    "id": "79",
+    "korean": "야/아",
+    "romanisation": "ya/a",
+    "translation": "Particule vocative (interpellation)",
+    "exampleSentence": "민준아, 이리 와! (Minjun-a, iri wa!) — Minjun, viens ici !"
+  },
+  {
+    "id": "80",
+    "korean": "조차",
+    "romanisation": "jocha",
+    "translation": "Particule « même » (connotation négative)",
+    "exampleSentence": "이름조차 몰라요 (ireum-jocha mollayo) — Je ne connais même pas son nom."
+  },
+  {
+    "id": "81",
+    "korean": "마저",
+    "romanisation": "majeo",
+    "translation": "Particule « même » (dernier élément d'une liste)",
+    "exampleSentence": "친구마저 떠났어요 (chingu-majeo tteonasseoyo) — Même mon ami (le dernier) est parti."
+  },
+  {
+    "id": "82",
+    "korean": "이든지/든지",
+    "romanisation": "ideunji/deunji",
+    "translation": "Particule « quel que soit / ou » (indifférence)",
+    "exampleSentence": "뭐든지 괜찮아요 (mwo-deunji gwaenchanhayo) — N'importe quoi me va."
+  },
+  {
+    "id": "83",
+    "korean": "씩",
+    "romanisation": "ssik",
+    "translation": "Particule distributive « chacun / à la fois »",
+    "exampleSentence": "하나씩 가져가세요 (hana-ssik gajyeogaseyo) — Prenez-en un chacun."
   }
 ]

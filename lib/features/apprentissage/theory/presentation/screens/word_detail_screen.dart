@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../utils/grammatical_type_label.dart';
 import '../viewmodels/categories_viewmodel.dart';
 
 // Écran: détails 
@@ -61,7 +62,7 @@ class WordDetailScreen extends ConsumerWidget {
                   // TYPE GRAMMATICAL 
                   _buildDetailRow(
                     label: 'Type grammatical',
-                    value: wordDetail.grammaticalType,
+                    value: grammaticalTypeLabel(wordDetail.grammaticalType),
                     color: Colors.blue,
                   ),
                   const SizedBox(height: 24),

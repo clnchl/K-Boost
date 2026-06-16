@@ -1,0 +1,218 @@
+[
+  {
+    "id": "p_topic",
+    "korean": "은/는",
+    "romanisation": "eun/neun",
+    "type": "topic",
+    "description": "Particule de thème — marque le sujet dont on parle ou introduit un contraste avec un autre élément. 은 s'utilise après une consonne, 는 après une voyelle.",
+    "exampleSentence": "나는 학생이에요 (na-neun haksaeng-ieyo) — Je suis étudiant."
+  },
+  {
+    "id": "p_subject",
+    "korean": "이/가",
+    "romanisation": "i/ga",
+    "type": "subject",
+    "description": "Particule de sujet — indique le sujet grammatical de la phrase, souvent pour introduire une nouvelle information ou insister sur l'identité du sujet. 이 s'utilise après une consonne, 가 après une voyelle.",
+    "exampleSentence": "비가 와요 (bi-ga wayo) — Il pleut."
+  },
+  {
+    "id": "p_object",
+    "korean": "을/를",
+    "romanisation": "eul/reul",
+    "type": "object",
+    "description": "Particule d'objet direct — marque le complément d'objet sur lequel porte l'action du verbe. 을 s'utilise après une consonne, 를 après une voyelle.",
+    "exampleSentence": "밥을 먹어요 (bap-eul meogeoyo) — Je mange du riz."
+  },
+  {
+    "id": "p_possessive",
+    "korean": "의",
+    "romanisation": "ui",
+    "type": "possessive",
+    "description": "Particule possessive — exprime la possession ou l'appartenance, équivalent du « de » français. Souvent prononcée « 에 » dans le coréen parlé courant.",
+    "exampleSentence": "친구의 책 (chingu-ui chaek) — Le livre de mon ami."
+  },
+  {
+    "id": "p_location_static",
+    "korean": "에",
+    "romanisation": "e",
+    "type": "location",
+    "description": "Particule de lieu statique, de direction et de temps — indique l'endroit où quelque chose se trouve, la destination vers laquelle on va, ou un moment précis. Ne s'utilise pas pour le lieu d'une action en cours (→ 에서 dans ce cas).",
+    "exampleSentence": "학교에 가요 (hakgyo-e gayo) — Je vais à l'école. / 집에 있어요 (jip-e isseoyo) — Je suis à la maison."
+  },
+  {
+    "id": "p_location_action",
+    "korean": "에서",
+    "romanisation": "eseo",
+    "type": "location_action",
+    "description": "Particule de lieu d'action ou de provenance — indique l'endroit où se déroule une action, ou le point de départ d'un mouvement. Différence clé avec 에 : 에서 implique une activité, 에 implique un état ou une destination.",
+    "exampleSentence": "도서관에서 공부해요 (doseogwan-eseo gongbuhaeyo) — J'étudie à la bibliothèque. / 서울에서 왔어요 (Seoul-eseo wasseoyo) — Je viens de Séoul."
+  },
+  {
+    "id": "p_direction_means",
+    "korean": "으로/로",
+    "romanisation": "euro/ro",
+    "type": "direction_means",
+    "description": "Particule de direction ou de moyen — exprime la direction vers laquelle on se dirige, le moyen ou l'outil utilisé, ou la transformation en quelque chose. 으로 s'utilise après une consonne (sauf ㄹ), 로 après une voyelle ou ㄹ.",
+    "exampleSentence": "버스로 가요 (beoseu-ro gayo) — J'y vais en bus. / 오른쪽으로 가세요 (oreunjjok-euro gaseyo) — Allez à droite."
+  },
+  {
+    "id": "p_indirect_object",
+    "korean": "에게/한테",
+    "romanisation": "ege/hante",
+    "type": "indirect_object",
+    "description": "Particule de destination vers une personne (objet indirect) — indique à qui quelque chose est donné ou dit. 에게 est plus formel/écrit, 한테 est informel et oral.",
+    "exampleSentence": "친구에게 줬어요 (chingu-ege jwosseoyo) — Je l'ai donné à mon ami."
+  },
+  {
+    "id": "p_from_person",
+    "korean": "에게서/한테서",
+    "romanisation": "egeseo/hanteseo",
+    "type": "from_person",
+    "description": "Particule de provenance depuis une personne — indique de qui quelque chose est reçu ou obtenu. 에게서 est formel/écrit, 한테서 est informel et oral.",
+    "exampleSentence": "친구에게서 편지를 받았어요 (chingu-egeseo pyeonji-reul badasseoyo) — J'ai reçu une lettre de mon ami."
+  },
+  {
+    "id": "p_and_formal",
+    "korean": "와/과",
+    "romanisation": "wa/gwa",
+    "type": "conjunction_formal",
+    "description": "Particule de coordination « et / avec » (registre formel ou écrit) — relie deux noms ou indique l'accompagnement. 와 s'utilise après une voyelle, 과 après une consonne.",
+    "exampleSentence": "사과와 바나나를 먹었어요 (sagwa-wa banana-reul meogeosseoyo) — J'ai mangé une pomme et une banane."
+  },
+  {
+    "id": "p_and_informal",
+    "korean": "이랑/랑",
+    "romanisation": "irang/rang",
+    "type": "conjunction_informal",
+    "description": "Particule de coordination « et / avec » (registre informel et oral) — équivalent de 와/과 dans la langue parlée courante. 이랑 s'utilise après une consonne, 랑 après une voyelle.",
+    "exampleSentence": "친구랑 영화를 봤어요 (chingu-rang yeonghwa-reul bwasseoyo) — J'ai regardé un film avec mon ami."
+  },
+  {
+    "id": "p_also",
+    "korean": "도",
+    "romanisation": "do",
+    "type": "additive",
+    "description": "Particule additive « aussi / également / même » — indique que quelque chose s'ajoute à ce qui vient d'être dit. Remplace 은/는, 이/가 ou 을/를 dans la phrase.",
+    "exampleSentence": "저도 학생이에요 (jeo-do haksaeng-ieyo) — Moi aussi, je suis étudiant."
+  },
+  {
+    "id": "p_only",
+    "korean": "만",
+    "romanisation": "man",
+    "type": "restrictive",
+    "description": "Particule restrictive « seulement / rien que » — limite l'énoncé à un seul élément. S'utilise avec des verbes affirmatifs (contrairement à 밖에 qui exige une négation).",
+    "exampleSentence": "물만 마셔요 (mul-man mashyeoyo) — Je bois seulement de l'eau."
+  },
+  {
+    "id": "p_from_time",
+    "korean": "부터",
+    "romanisation": "buteo",
+    "type": "starting_point",
+    "description": "Particule de point de départ temporel ou spatial — indique le début d'une période ou d'une action. Souvent utilisée en paire avec 까지 (de… jusqu'à…).",
+    "exampleSentence": "아침부터 저녁까지 일해요 (achim-buteo jeonyeok-kkaji ilhaeyo) — Je travaille du matin jusqu'au soir."
+  },
+  {
+    "id": "p_until",
+    "korean": "까지",
+    "romanisation": "kkaji",
+    "type": "endpoint",
+    "description": "Particule de point d'arrivée temporel ou spatial — indique la limite jusqu'à laquelle quelque chose s'étend (temps, lieu, degré). Souvent utilisée en paire avec 부터.",
+    "exampleSentence": "서울까지 두 시간 걸려요 (Seoul-kkaji du sigan geollyeoyo) — Il faut deux heures pour aller jusqu'à Séoul."
+  },
+  {
+    "id": "p_comparison",
+    "korean": "보다",
+    "romanisation": "boda",
+    "type": "comparison",
+    "description": "Particule de comparaison « plus que / par rapport à » — introduit l'élément avec lequel on compare. Attention : même graphie que le verbe 보다 (voir), mais usage grammatical différent.",
+    "exampleSentence": "저보다 키가 커요 (jeo-boda ki-ga keoyo) — Il est plus grand que moi."
+  },
+  {
+    "id": "p_like",
+    "korean": "처럼",
+    "romanisation": "cheoreom",
+    "type": "similarity",
+    "description": "Particule de similitude « comme / tel que / à la manière de » — exprime une ressemblance ou une analogie entre deux éléments.",
+    "exampleSentence": "새처럼 날고 싶어요 (sae-cheoreom nalgo sipeoyo) — Je veux voler comme un oiseau."
+  },
+  {
+    "id": "p_every",
+    "korean": "마다",
+    "romanisation": "mada",
+    "type": "distributive_time",
+    "description": "Particule distributive temporelle « chaque / tous les » — indique une répétition régulière pour chaque unité de temps ou d'élément d'une liste.",
+    "exampleSentence": "날마다 운동해요 (nal-mada undonghaeyo) — Je fais du sport tous les jours."
+  },
+  {
+    "id": "p_only_negative",
+    "korean": "밖에",
+    "romanisation": "bakke",
+    "type": "restrictive_negative",
+    "description": "Particule restrictive négative « ne… que » — exprime une restriction mais s'utilise obligatoirement avec un verbe à la forme négative (없다, 모르다, 안…, etc.). Plus fort que 만 sur le plan émotionnel.",
+    "exampleSentence": "천 원밖에 없어요 (cheon won-bakke eopseoyo) — Je n'ai que mille wons."
+  },
+  {
+    "id": "p_to_honorific",
+    "korean": "께",
+    "romanisation": "kke",
+    "type": "indirect_object_honorific",
+    "description": "Particule de destination honorifique — équivalent de 에게/한테 mais employée lorsqu'on s'adresse ou qu'on parle d'une personne à qui on doit du respect (professeur, supérieur, parent âgé…).",
+    "exampleSentence": "선생님께 드렸어요 (seonsaengnim-kke deuryeosseoyo) — Je l'ai offert au professeur."
+  },
+  {
+    "id": "p_subject_honorific",
+    "korean": "께서",
+    "romanisation": "kkeseo",
+    "type": "subject_honorific",
+    "description": "Particule de sujet honorifique — équivalent de 이/가 utilisé lorsque le sujet de la phrase est une personne digne de respect. Accompagne généralement un verbe à la forme honorifique en -(으)시-.",
+    "exampleSentence": "선생님께서 오셨어요 (seonsaengnim-kkeseo osyeosseoyo) — Le professeur est arrivé."
+  },
+  {
+    "id": "p_or",
+    "korean": "이나/나",
+    "romanisation": "ina/na",
+    "type": "alternative",
+    "description": "Particule alternative « ou » — présente un choix entre deux options ou exprime une approximation (environ). 이나 après une consonne, 나 après une voyelle.",
+    "exampleSentence": "커피나 차를 드릴까요? (keopi-na cha-reul deurilkkayo?) — Je vous sers du café ou du thé ?"
+  },
+  {
+    "id": "p_vocative",
+    "korean": "야/아",
+    "romanisation": "ya/a",
+    "type": "vocative",
+    "description": "Particule vocative d'interpellation — s'attache directement à un prénom pour appeler quelqu'un de façon familière (entre amis, avec des enfants). 야 après une voyelle, 아 après une consonne. Ne s'utilise jamais avec une personne âgée ou supérieure.",
+    "exampleSentence": "민준아, 이리 와! (Minjun-a, iri wa!) — Minjun, viens ici !"
+  },
+  {
+    "id": "p_even_negative",
+    "korean": "조차",
+    "romanisation": "jocha",
+    "type": "inclusive_negative",
+    "description": "Particule d'emphase négative « même » — souligne que même l'élément le plus basique ou attendu est absent ou impossible. Implique une surprise ou une déception. S'utilise généralement avec une négation ou une situation défavorable.",
+    "exampleSentence": "이름조차 몰라요 (ireum-jocha mollayo) — Je ne connais même pas son nom."
+  },
+  {
+    "id": "p_even_last",
+    "korean": "마저",
+    "romanisation": "majeo",
+    "type": "inclusive_final",
+    "description": "Particule d'emphase finale « même » — indique que le dernier élément restant (souvent le seul espoir) est également concerné par une situation négative. Plus dramatique que 조차.",
+    "exampleSentence": "친구마저 떠났어요 (chingu-majeo tteonasseoyo) — Même mon ami (le dernier) est parti."
+  },
+  {
+    "id": "p_whatever",
+    "korean": "이든지/든지",
+    "romanisation": "ideunji/deunji",
+    "type": "indifference",
+    "description": "Particule d'indifférence « quel que soit / ou bien… » — indique que peu importe le choix ou l'option, le résultat est identique. Exprime l'ouverture ou l'indifférence. 이든지 après une consonne, 든지 après une voyelle.",
+    "exampleSentence": "뭐든지 괜찮아요 (mwo-deunji gwaenchanhayo) — N'importe quoi me va."
+  },
+  {
+    "id": "p_distributive",
+    "korean": "씩",
+    "romanisation": "ssik",
+    "type": "distributive",
+    "description": "Particule distributive « chacun / à la fois / par unité » — indique une répartition égale entre plusieurs personnes ou occurrences. S'utilise après un nombre ou une quantité.",
+    "exampleSentence": "하나씩 가져가세요 (hana-ssik gajyeogaseyo) — Prenez-en un chacun."
+  }
+]

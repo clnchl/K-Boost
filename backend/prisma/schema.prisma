@@ -9,6 +9,66 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+// ─── Enums (typed vocabulary metadata) ───────────────────────────────────────
+
+enum ParticleType {
+  topic
+  subject
+  object
+  possessive
+  location
+  location_action
+  direction_means
+  indirect_object
+  from_person
+  conjunction_formal
+  conjunction_informal
+  additive
+  restrictive
+  starting_point
+  endpoint
+  comparison
+  similarity
+  distributive_time
+  restrictive_negative
+  indirect_object_honorific
+  subject_honorific
+  alternative
+  vocative
+  inclusive_negative
+  inclusive_final
+  indifference
+  distributive
+  direction
+  conjunction
+  other
+}
+
+enum TenseType {
+  present
+  past
+  future
+}
+
+enum PolitenessLevelType {
+  casual
+  polite
+  formal
+}
+
+enum GrammaticalType {
+  noun
+  verb
+  adjective
+  adverb
+  pronoun
+  particle
+  expression
+  interrogative
+}
+
+// ─── Theory module ───────────────────────────────────────────────────────────
+
 model Category {
   id    String @id
   name  String
@@ -18,30 +78,79 @@ model Category {
 }
 
 model Word {
-  id           String      @id
+  id           String  @id
   korean       String
   romanisation String
   translation  String
   categoryId   String
-  category     Category    @relation(fields: [categoryId], references: [id])
-  detail       WordDetail?
+
+  grammaticalType GrammaticalType
+
+  // Reserved for future extensions (nullable until populated)
+  topikLevel Int?    @map("topik_level")
+  audioUrl   String? @map("audio_url")
+
+  category         Category              @relation(fields: [categoryId], references: [id])
+  detail           WordDetail?
+  particles        WordParticle[]
+  conjugations     WordConjugation[]
 
   @@index([categoryId])
+  @@index([topikLevel])
   @@map("words")
 }
 
 model WordDetail {
-  id               String @id
-  wordId           String @unique
-  korean           String
-  romanisation     String
-  translation      String
-  grammaticalType  String
-  exampleSentence  String
-  word             Word   @relation(fields: [wordId], references: [id])
+  id              String @id
+  wordId          String @unique
+  korean          String
+  romanisation    String
+  translation     String
+  exampleSentence String
+  word            Word   @relation(fields: [wordId], references: [id], onDelete: Cascade)
 
   @@map("word_details")
 }
+
+model Particle {
+  id              String       @id
+  korean          String
+  romanisation    String
+  type            ParticleType
+  description     String
+  exampleSentence String       @map("example_sentence")
+  words           WordParticle[]
+
+  @@index([type])
+  @@map("particles")
+}
+
+model WordParticle {
+  wordId     String @map("word_id")
+  particleId String @map("particle_id")
+  word       Word     @relation(fields: [wordId], references: [id], onDelete: Cascade)
+  particle   Particle @relation(fields: [particleId], references: [id], onDelete: Cascade)
+
+  @@id([wordId, particleId])
+  @@index([particleId])
+  @@map("word_particles")
+}
+
+model WordConjugation {
+  id           String @id
+  wordId       String @map("word_id")
+  tense        TenseType
+  politeness   PolitenessLevelType
+  korean       String
+  romanisation String
+  translation  String
+  word Word @relation(fields: [wordId], references: [id], onDelete: Cascade)
+  @@unique([wordId, tense, politeness])
+  @@index([wordId])
+  @@map("word_conjugations")
+}
+
+// ─── Courses module ──────────────────────────────────────────────────────────
 
 model HangulExercise {
   id              String   @id
