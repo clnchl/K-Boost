@@ -1,0 +1,34 @@
+[
+  {
+    "wordId": "4",
+    "particleId": "p_topic"
+  },
+  {
+    "wordId": "4",
+    "particleId": "p_object"
+  },
+  {
+    "wordId": "5",
+    "particleId": "p_topic"
+  },
+  {
+    "wordId": "5",
+    "particleId": "p_location_static"
+  },
+  {
+    "wordId": "43",
+    "particleId": "p_topic"
+  },
+  {
+    "wordId": "43",
+    "particleId": "p_object"
+  },
+  {
+    "wordId": "31",
+    "particleId": "p_location_static"
+  },
+  {
+    "wordId": "31",
+    "particleId": "p_possessive"
+  }
+]

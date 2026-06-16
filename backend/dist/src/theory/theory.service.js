@@ -48,12 +48,25 @@ let TheoryService = class TheoryService {
             throw new common_2.BadRequestException('Word ID is required');
         }
         const detail = await this.prisma.wordDetail.findUnique({
-            where: { wordId }
+            where: { wordId },
+            include: {
+                word: {
+                    select: { grammaticalType: true },
+                },
+            },
         });
         if (!detail) {
             throw new common_2.NotFoundException(`Word with ID ${wordId} not found`);
         }
-        return detail;
+        return {
+            id: detail.id,
+            wordId: detail.wordId,
+            korean: detail.korean,
+            romanisation: detail.romanisation,
+            translation: detail.translation,
+            exampleSentence: detail.exampleSentence,
+            grammaticalType: detail.word.grammaticalType,
+        };
     }
 };
 exports.TheoryService = TheoryService;

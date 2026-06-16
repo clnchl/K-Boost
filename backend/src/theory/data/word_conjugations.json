@@ -1,0 +1,245 @@
+[
+  {
+    "id": "wc_4_present_casual",
+    "wordId": "4",
+    "tense": "present",
+    "politeness": "casual",
+    "korean": "먹어",
+    "romanisation": "meogeo",
+    "translation": "Mange (informel)"
+  },
+  {
+    "id": "wc_4_present_polite",
+    "wordId": "4",
+    "tense": "present",
+    "politeness": "polite",
+    "korean": "먹어요",
+    "romanisation": "meogeoyo",
+    "translation": "Mange (poli)"
+  },
+  {
+    "id": "wc_4_present_formal",
+    "wordId": "4",
+    "tense": "present",
+    "politeness": "formal",
+    "korean": "먹습니다",
+    "romanisation": "meokseumnida",
+    "translation": "Mange (formel)"
+  },
+  {
+    "id": "wc_4_past_casual",
+    "wordId": "4",
+    "tense": "past",
+    "politeness": "casual",
+    "korean": "먹었어",
+    "romanisation": "meogeosseo",
+    "translation": "A mangé (informel)"
+  },
+  {
+    "id": "wc_4_past_polite",
+    "wordId": "4",
+    "tense": "past",
+    "politeness": "polite",
+    "korean": "먹었어요",
+    "romanisation": "meogeosseoyo",
+    "translation": "A mangé (poli)"
+  },
+  {
+    "id": "wc_4_past_formal",
+    "wordId": "4",
+    "tense": "past",
+    "politeness": "formal",
+    "korean": "먹었습니다",
+    "romanisation": "meogeotseumnida",
+    "translation": "A mangé (formel)"
+  },
+  {
+    "id": "wc_4_future_casual",
+    "wordId": "4",
+    "tense": "future",
+    "politeness": "casual",
+    "korean": "먹을 거야",
+    "romanisation": "meogeul geoya",
+    "translation": "Mangera (informel)"
+  },
+  {
+    "id": "wc_4_future_polite",
+    "wordId": "4",
+    "tense": "future",
+    "politeness": "polite",
+    "korean": "먹을 거예요",
+    "romanisation": "meogeul geoyeyo",
+    "translation": "Mangera (poli)"
+  },
+  {
+    "id": "wc_4_future_formal",
+    "wordId": "4",
+    "tense": "future",
+    "politeness": "formal",
+    "korean": "먹을 것입니다",
+    "romanisation": "meogeul geosimnida",
+    "translation": "Mangera (formel)"
+  },
+  {
+    "id": "wc_5_present_casual",
+    "wordId": "5",
+    "tense": "present",
+    "politeness": "casual",
+    "korean": "가",
+    "romanisation": "ga",
+    "translation": "Va (informel)"
+  },
+  {
+    "id": "wc_5_present_polite",
+    "wordId": "5",
+    "tense": "present",
+    "politeness": "polite",
+    "korean": "가요",
+    "romanisation": "gayo",
+    "translation": "Va (poli)"
+  },
+  {
+    "id": "wc_5_present_formal",
+    "wordId": "5",
+    "tense": "present",
+    "politeness": "formal",
+    "korean": "갑니다",
+    "romanisation": "gamnida",
+    "translation": "Va (formel)"
+  },
+  {
+    "id": "wc_5_past_casual",
+    "wordId": "5",
+    "tense": "past",
+    "politeness": "casual",
+    "korean": "갔어",
+    "romanisation": "gasseo",
+    "translation": "Est allé (informel)"
+  },
+  {
+    "id": "wc_5_past_polite",
+    "wordId": "5",
+    "tense": "past",
+    "politeness": "polite",
+    "korean": "갔어요",
+    "romanisation": "gasseoyo",
+    "translation": "Est allé (poli)"
+  },
+  {
+    "id": "wc_5_past_formal",
+    "wordId": "5",
+    "tense": "past",
+    "politeness": "formal",
+    "korean": "갔습니다",
+    "romanisation": "gatseumnida",
+    "translation": "Est allé (formel)"
+  },
+  {
+    "id": "wc_5_future_casual",
+    "wordId": "5",
+    "tense": "future",
+    "politeness": "casual",
+    "korean": "갈 거야",
+    "romanisation": "gal geoya",
+    "translation": "Ira (informel)"
+  },
+  {
+    "id": "wc_5_future_polite",
+    "wordId": "5",
+    "tense": "future",
+    "politeness": "polite",
+    "korean": "갈 거예요",
+    "romanisation": "gal geoyeyo",
+    "translation": "Ira (poli)"
+  },
+  {
+    "id": "wc_5_future_formal",
+    "wordId": "5",
+    "tense": "future",
+    "politeness": "formal",
+    "korean": "갈 것입니다",
+    "romanisation": "gal geosimnida",
+    "translation": "Ira (formel)"
+  },
+  {
+    "id": "wc_43_present_casual",
+    "wordId": "43",
+    "tense": "present",
+    "politeness": "casual",
+    "korean": "봐",
+    "romanisation": "bwa",
+    "translation": "Regarde (informel)"
+  },
+  {
+    "id": "wc_43_present_polite",
+    "wordId": "43",
+    "tense": "present",
+    "politeness": "polite",
+    "korean": "봐요",
+    "romanisation": "bwayo",
+    "translation": "Regarde (poli)"
+  },
+  {
+    "id": "wc_43_present_formal",
+    "wordId": "43",
+    "tense": "present",
+    "politeness": "formal",
+    "korean": "봅니다",
+    "romanisation": "bomnida",
+    "translation": "Regarde (formel)"
+  },
+  {
+    "id": "wc_43_past_casual",
+    "wordId": "43",
+    "tense": "past",
+    "politeness": "casual",
+    "korean": "봤어",
+    "romanisation": "bwasseo",
+    "translation": "A vu (informel)"
+  },
+  {
+    "id": "wc_43_past_polite",
+    "wordId": "43",
+    "tense": "past",
+    "politeness": "polite",
+    "korean": "봤어요",
+    "romanisation": "bwasseoyo",
+    "translation": "A vu (poli)"
+  },
+  {
+    "id": "wc_43_past_formal",
+    "wordId": "43",
+    "tense": "past",
+    "politeness": "formal",
+    "korean": "봤습니다",
+    "romanisation": "bwatseumnida",
+    "translation": "A vu (formel)"
+  },
+  {
+    "id": "wc_43_future_casual",
+    "wordId": "43",
+    "tense": "future",
+    "politeness": "casual",
+    "korean": "볼 거야",
+    "romanisation": "bol geoya",
+    "translation": "Verra (informel)"
+  },
+  {
+    "id": "wc_43_future_polite",
+    "wordId": "43",
+    "tense": "future",
+    "politeness": "polite",
+    "korean": "볼 거예요",
+    "romanisation": "bol geoyeyo",
+    "translation": "Verra (poli)"
+  },
+  {
+    "id": "wc_43_future_formal",
+    "wordId": "43",
+    "tense": "future",
+    "politeness": "formal",
+    "korean": "볼 것입니다",
+    "romanisation": "bol geosimnida",
+    "translation": "Verra (formel)"
+  }
+]

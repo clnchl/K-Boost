@@ -9,6 +9,7 @@ void main() {
       romanisation: 'na',
       translation: 'Je/Moi',
       categoryId: '1',
+      grammaticalType: 'pronoun',
     );
 
     expect(word.korean, equals('나'));

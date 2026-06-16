@@ -1,7 +1,8 @@
 import { Injectable } from '@nestjs/common';
 import { BadRequestException, NotFoundException } from '@nestjs/common';
-import { Category, Word, WordDetail } from '@prisma/client';
+import { Category, Word } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
+import { WordDetailResponseDto } from './dto/word-detail.response';
 
 // Ce service gère toute la logique métier pour récupérer les données de la théorie
 @Injectable()
@@ -42,22 +43,33 @@ export class TheoryService {
     });
   }
 
-  // Retourne le détail d'un mot spécifique par son ID
-  async getWordDetail(wordId: string): Promise<WordDetail> {
-    // Gestion d'erreur si l'id est vide
+  // Retourne le détail d'un mot (WordDetail + grammaticalType depuis Word)
+  async getWordDetail(wordId: string): Promise<WordDetailResponseDto> {
     if (!wordId || wordId.trim() === '') {
       throw new BadRequestException('Word ID is required');
     }
 
     const detail = await this.prisma.wordDetail.findUnique({
-      where: { wordId }
+      where: { wordId },
+      include: {
+        word: {
+          select: { grammaticalType: true },
+        },
+      },
     });
 
-    // Gestion d'erreur si le mot n'existe pas
     if (!detail) {
       throw new NotFoundException(`Word with ID ${wordId} not found`);
     }
 
-    return detail;
+    return {
+      id: detail.id,
+      wordId: detail.wordId,
+      korean: detail.korean,
+      romanisation: detail.romanisation,
+      translation: detail.translation,
+      exampleSentence: detail.exampleSentence,
+      grammaticalType: detail.word.grammaticalType,
+    };
   }
 }
